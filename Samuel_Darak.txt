@@ -11,7 +11,7 @@ while pokusy > pokusy_uzivatela:        #Kontrola pinu
     pin_1 = int (input ("zadaj pin :"))
 
     if pin == pin_1:    #Ak je pin spravny zobrazi sa ponuka
-        print ("✅vyber si ponuku:✅\n")   
+        print ("vyber si ponuku:\n")   
         print ("1.Zostaok\n2.Vklad\n3.výber\n4.Koniec") 
         break
 
@@ -19,7 +19,7 @@ while pokusy > pokusy_uzivatela:        #Kontrola pinu
         pokusy_uzivatela = pokusy_uzivatela+1   #ak je Pin nespravny do premenej sa priratavaju pokusy
         a=a-1
         if pokusy > pokusy_uzivatela:
-            print ("🙉Pin je nespravny skus to ešte raz maš:",a,"pokusi")
+            print ("Pin je nespravny skus to ešte raz maš:",a,"pokusi")
 
         else:
             print ("Priliš vela pokusov, karta je zablokovana") #ak je splenan podmienka program sa vypne
@@ -36,26 +36,26 @@ while True:                     #ak je pin spravny spusti sa dany cyklus
         print ("kolko chceš vložiť")
         vklad = int (input ("zadaj sumu:"))
         peniaze = peniaze + vklad
-        print ("na učte maš :",peniaze,"€✅")
+        print ("na učte maš :",peniaze,"€")
 
     elif ponuka == "3":                 #podmienka 3 je na vyber penazi
-        print ("na učte mas:",peniaze,"🦷") 
+        print ("na učte mas:",peniaze) 
         vyber = int(input("kolko chceš vybrat?"))
 
         if peniaze >= vyber: 
             peniaze = peniaze - vyber 
-            print ("vybral si si",vyber,"€✅\n na učte maš:",peniaze)
+            print ("vybral si si",vyber,"€\n na učte maš:",peniaze)
 
-        else: print ("nemaš dostatok financie❌")
+        else: print ("nemaš dostatok financie")
 
 
     elif ponuka == "4":         #podmienka Koniec
-        print ("Ďakujeme za navstevu 💪")
+        print ("Ďakujeme za navstevu ")
         break
 
     else:               #ak uzivatel zada niečo zle
         print ("neplatna volba")
-        print ("✅vyber si ponuku:✅\n")   
+        print ("vyber si ponuku:\n")   
         print ("1.Zostaok\n2.Vklad\n3.výber\n4.História operácií\n5.Koniec") 
         
         
